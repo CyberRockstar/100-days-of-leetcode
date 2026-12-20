@@ -1,0 +1,13 @@
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
+
+        # Store all unique numbers in a set
+        unique_numbers = set(nums)
+
+        # Compare the set size with the original list size
+        # If sizes differ, duplicates are present
+        if len(unique_numbers) != len(nums):
+            return True
+
+        # If both sizes are equal, all numbers are unique
+        return False
