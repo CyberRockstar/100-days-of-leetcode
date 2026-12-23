@@ -8,6 +8,4 @@ class Solution:
         # If sizes differ, duplicates are present
         if len(unique_numbers) != len(nums):
             return True
-
-        # If both sizes are equal, all numbers are unique
         return False
